@@ -1,0 +1,6 @@
+out/
+*.class
+bank.dat
+students.csv
+report.txt
+.vscode/
